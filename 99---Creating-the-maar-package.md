@@ -56,26 +56,26 @@ pkgdown::build_site()
 # Setup tidy github labels
 # Note: First a GITHUB token needs to be added to your account
 #       see here: https://kbroman.org/AdvData/18_rpack_demo.html
-# use_github_labels(delete_default = TRUE)
+usethis::use_github_labels(delete_default = TRUE)
 
 # Now create tidy labels
-# usethis::use_tidy_labels()
+usethis::use_tidy_labels()
 
 # Use tidy style preferences
 # First convenience wrapper that calls use_tidy_contributing(), use_tidy_issue_template(), use_tidy_support(), use_tidy_coc().
-# usethis::use_tidy_github()
+usethis::use_tidy_github()
 
 # Clean up package using tidy style
 # Puts fields in standard order and alphabetises dependencies.
-# usethis::use_tidy_description()
+usethis::use_tidy_description()
 
 # Imports a standard set of helpers to facilitate programming with the tidy
 # eval toolkit.
-# usethis::use_tidy_eval()
-# devtools::document()
+usethis::use_tidy_eval()
+devtools::document()
 
 # styles source code according to the tidyverse style guide. This function will overwrite files! See below for usage advice.
-# usethis::use_tidy_style()
+usethis::use_tidy_style()
 
 # Sets up the following workflows using GitHub Actions:
 # Run R CMD check on the current release, devel, and four previous versions of R.
@@ -90,5 +90,5 @@ usethis::use_tidy_github_actions()
 # configures a GitHub Action to automatically build the pkgdown site and deploy
 # it via GitHub Pages
 usethis::use_github_action("pkgdown")
-# usethis::use_tidy_pkgdown()
+usethis::use_tidy_pkgdown()
 ```
