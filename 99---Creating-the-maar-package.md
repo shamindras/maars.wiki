@@ -51,9 +51,44 @@ pkgdown::build_site()
 # 1. Then need to go to Github settings for the maar package i.e.
 #    https://github.com/shamindras/maar/settings
 # 2. Scroll to Github Pages section and select dropdown and set branch to
-#    be "main/(docs)". Then click "Save"
+#    be "main/(root)". Then click "Save"
 
-# Add magrittr pipe `%>%`
-usethis::use_pipe()
-devtools::document() # to ensure it is now a function
+# Setup tidy github labels
+# Note: First a GITHUB token needs to be added to your account
+#       see here: https://kbroman.org/AdvData/18_rpack_demo.html
+# use_github_labels(delete_default = TRUE)
+
+# Now create tidy labels
+# usethis::use_tidy_labels()
+
+# Use tidy style preferences
+# First convenience wrapper that calls use_tidy_contributing(), use_tidy_issue_template(), use_tidy_support(), use_tidy_coc().
+# usethis::use_tidy_github()
+
+# Clean up package using tidy style
+# Puts fields in standard order and alphabetises dependencies.
+# usethis::use_tidy_description()
+
+# Imports a standard set of helpers to facilitate programming with the tidy
+# eval toolkit.
+# usethis::use_tidy_eval()
+# devtools::document()
+
+# styles source code according to the tidyverse style guide. This function will overwrite files! See below for usage advice.
+# usethis::use_tidy_style()
+
+# Sets up the following workflows using GitHub Actions:
+# Run R CMD check on the current release, devel, and four previous versions of R.
+# Report test coverage.
+# Build and deploy a pkgdown site.
+# Provide two commands to be used in pull requests:
+#   /document to run roxygen2::roxygenise() and update the PR, and
+#   /style to run styler::style_pkg() and update the PR.
+usethis::use_tidy_github_actions()
+
+# Implements the pkgdown setup used for most tidyverse and r-lib packages:
+# configures a GitHub Action to automatically build the pkgdown site and deploy
+# it via GitHub Pages
+usethis::use_github_action("pkgdown")
+# usethis::use_tidy_pkgdown()
 ```
