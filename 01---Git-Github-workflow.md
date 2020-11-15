@@ -13,8 +13,6 @@ We can use the following workflow for our `pull-commit-review-merge` cycle:
 ```bash
 origin	git@github.com:**your-username-here**/scikit-learn-sandbox.git (fetch)
 origin	git@github.com:**your-username-here**/scikit-learn-sandbox.git (push)
-upstream	git@github.com:Yu-Group/scikit-learn-sandbox.git (fetch)
-upstream	git@github.com:Yu-Group/scikit-learn-sandbox.git (push)
 ```
 
 ### Git-Github - Typical Workflow
