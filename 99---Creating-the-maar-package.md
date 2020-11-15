@@ -51,5 +51,8 @@ pkgdown::build_site()
 # 1. Then need to go to Github settings for the maar package i.e.
 #    https://github.com/shamindras/maar/settings
 # 2. Scroll to Github Pages section and select dropdown and set branch to
-#    be "main/(root)". Then click "Save"
+#    be "main/(docs)". Then click "Save"
+
+# Add magrittr pipe `%>%`
+usethis::use_pipe()
 ```
