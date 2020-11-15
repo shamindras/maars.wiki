@@ -55,4 +55,5 @@ pkgdown::build_site()
 
 # Add magrittr pipe `%>%`
 usethis::use_pipe()
+devtools::document() # to ensure it is now a function
 ```
